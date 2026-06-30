@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Open Bed Oregon - Connect, collaborate, and grow. A welcoming community for Adult Family Home providers across Oregon." />
+    <meta name="theme-color" content="#FFFFFF" />
+    <title>Open Bed Oregon - Connect. Collaborate. Grow.</title>
+  </head>
+  <body>
+    <script>
+      (function(w, d, t, h, s, n) {
+        w.FlodeskObject = n;
+        var fn = function() {
+          (w[n].q = w[n].q || []).push(arguments);
+        };
+        w[n] = w[n] || fn;
+        var f = d.getElementsByTagName(t)[0];
+        var v = '?v=' + Math.floor(new Date().getTime() / (120 * 1000)) * 60;
+        var sm = d.createElement(t);
+        sm.async = true;
+        sm.type = 'module';
+        sm.src = h + s + '.mjs' + v;
+        f.parentNode.insertBefore(sm, f);
+        var sn = d.createElement(t);
+        sn.async = true;
+        sn.noModule = true;
+        sn.src = h + s + '.js' + v;
+        f.parentNode.insertBefore(sn, f);
+      })(window, document, 'script', 'https://assets.flodesk.com', '/universal', 'fd');
+    </script>
+    <div id="root"><p style="padding:2rem;text-align:center;color:#2B3210;font-family:system-ui,sans-serif;">Loading Open Bed…</p></div>
+    <noscript><p style="padding:2rem;text-align:center;color:#2B3210;">Please enable JavaScript.</p></noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
